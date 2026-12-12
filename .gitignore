@@ -1,0 +1,6 @@
+# CodeIgniter / lokal
+application/logs/*
+!application/logs/.gitkeep
+application/cache/sessions/*
+!application/cache/sessions/.gitkeep
+.DS_Store
